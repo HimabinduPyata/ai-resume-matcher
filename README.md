@@ -1,4 +1,4 @@
-# 📄 AI Resume Matcher
+# AI Resume Matcher
 
 An AI-powered resume evaluation tool that compares a candidate’s resume with a job description and provides structured feedback including match score, missing skills, strengths, and improvement suggestions.
 
@@ -6,24 +6,24 @@ Built using Python, Streamlit, and OpenAI GPT-4o-mini.
 
 ---
 
-## 🚀 Live Demo
-👉 https://your-streamlit-app-link.streamlit.app
+## Live Demo
+https://your-streamlit-app-link.streamlit.app
 
 ---
 
-## ✨ Features
+## Features
 
-- 📊 AI-powered resume vs job description analysis
-- 🧠 Match score prediction (0–100%)
-- 🟢 Matching skills detection
-- 🔴 Missing skills identification
-- 💪 Strengths analysis
-- 🚀 Improvement suggestions
-- 📈 Clean SaaS-style dashboard UI
+- AI-powered resume vs job description analysis
+- Match score prediction (0–100%)
+- Matching skills detection
+- Missing skills identification
+- Strengths analysis
+- Improvement suggestions
+- Clean SaaS-style dashboard UI
 
 ---
 
-## 🧠 Example
+## Example
 
 **Input:**
 
@@ -41,7 +41,7 @@ Python, AWS, Kubernetes, Microservices
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python
 - Streamlit
@@ -50,7 +50,7 @@ Python, AWS, Kubernetes, Microservices
 
 ---
 
-## 🧠 What I Learned
+## What I Learned
 
 - Prompt engineering for structured outputs (JSON)
 - Building AI evaluation systems (not just chatbots)
@@ -60,13 +60,13 @@ Python, AWS, Kubernetes, Microservices
 
 ---
 
-## 📌 Architecture
+## Architecture
 
 User Input → Streamlit UI → OpenAI API → Structured JSON → Dashboard UI
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 
 - PDF resume upload
 - Downloadable report (PDF)
